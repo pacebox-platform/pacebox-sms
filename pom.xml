@@ -6,6 +6,7 @@
     <groupId>tech.mhuang.pacebox</groupId>
     <artifactId>pacebox-sms</artifactId>
     <version>1.0.0</version>
+    <url>https://gitee.com/pacebox/pacebox-sms.git</url>
     <name>pacebox-sms</name>
     <description>pacebox sms plugin</description>
     <properties>

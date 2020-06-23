@@ -43,9 +43,10 @@ public class SmsTemplate implements SmsOperation {
     }
 
 
-    public void setInterceptors(List<SmsSendInterceptor> smsSendInterceptors){
+    public void setInterceptors(List<SmsSendInterceptor> smsSendInterceptors) {
         this.interceptors = smsSendInterceptors;
     }
+
     /**
      * 发送短信
      *

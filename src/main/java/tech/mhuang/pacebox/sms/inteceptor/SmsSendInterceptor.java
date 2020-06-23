@@ -27,7 +27,7 @@ public interface SmsSendInterceptor extends BaseInterceptor<BaseChain<SmsSendReq
      * @since 1.0.0
      */
     @Slf4j
-    class Standard implements SmsSendInterceptor{
+    class Standard implements SmsSendInterceptor {
 
         /**
          * 具体配置了多少个短信处理器(发送时进行指定）
