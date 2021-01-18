@@ -11,6 +11,11 @@ import tech.mhuang.pacebox.sms.domain.SmsSendResult;
  */
 public interface BaseSmsHandler {
 
+    /**
+     * 设置属性
+     *
+     * @param properties 属性
+     */
     void setFieldProperties(SmsFieldProperties properties);
 
     /**
