@@ -1,4 +1,4 @@
-package tech.mhuang.pacebox.sms.aliyun;
+package tech.mhuang.pacebox.sms.extract.aliyun;
 
 /**
  * 阿里云短信常量类

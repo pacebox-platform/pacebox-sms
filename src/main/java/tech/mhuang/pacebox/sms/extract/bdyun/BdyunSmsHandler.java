@@ -1,4 +1,4 @@
-package tech.mhuang.pacebox.sms.bdyun;
+package tech.mhuang.pacebox.sms.extract.bdyun;
 
 import com.baidubce.auth.DefaultBceCredentials;
 import com.baidubce.services.sms.SmsClient;

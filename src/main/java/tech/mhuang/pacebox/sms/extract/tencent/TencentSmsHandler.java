@@ -1,4 +1,4 @@
-package tech.mhuang.pacebox.sms.tencent;
+package tech.mhuang.pacebox.sms.extract.tencent;
 
 import com.tencentcloudapi.common.Credential;
 import com.tencentcloudapi.common.exception.TencentCloudSDKException;
@@ -42,7 +42,7 @@ public class TencentSmsHandler implements BaseSmsHandler {
             httpProfile.setProxyHost(properties.getProxyHost());
             httpProfile.setProxyPort(properties.getProxyPort());
         }
-        this.client = new SmsClient(credential, "", clientProfile);
+        this.client = new SmsClient(credential, properties.getRegion(), clientProfile);
     }
 
     @Override

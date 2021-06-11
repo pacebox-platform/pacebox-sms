@@ -1,4 +1,4 @@
-package tech.mhuang.pacebox.sms.aliyun;
+package tech.mhuang.pacebox.sms.extract.aliyun;
 
 import com.alibaba.fastjson.JSON;
 import com.alibaba.fastjson.JSONObject;
