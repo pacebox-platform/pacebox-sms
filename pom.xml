@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>tech.mhuang.pacebox</groupId>
     <artifactId>pacebox-sms</artifactId>
-    <version>1.0.2</version>
+    <version>1.0.3</version>
     <url>https://gitee.com/pacebox/pacebox-sms.git</url>
     <name>pacebox-sms</name>
     <description>pacebox sms plugin</description>
@@ -13,12 +13,12 @@
         <project.build.sourceEncoding>utf-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>utf-8</project.reporting.outputEncoding>
         <java.version>1.8</java.version>
-        <lombok.version>1.18.16</lombok.version>
-        <pacebox.core.version>1.0.14</pacebox.core.version>
-        <aliyun.sms.version>4.5.17</aliyun.sms.version>
-        <tencent.sms.version>4.0.11</tencent.sms.version>
-        <bd.sms.version>0.10.151</bd.sms.version>
-        <fastjson.version>1.2.75</fastjson.version>
+        <lombok.version>1.18.22</lombok.version>
+        <pacebox.core.version>1.1.5</pacebox.core.version>
+        <aliyun.sms.version>4.6.0</aliyun.sms.version>
+        <tencent.sms.version>3.1.444</tencent.sms.version>
+        <bd.sms.version>0.10.194</bd.sms.version>
+        <fastjson.version>1.2.79</fastjson.version>
     </properties>
     <dependencies>
         <dependency>
