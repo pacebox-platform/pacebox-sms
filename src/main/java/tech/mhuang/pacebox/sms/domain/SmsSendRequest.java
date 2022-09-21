@@ -58,4 +58,9 @@ public class SmsSendRequest {
      * 扩展参数、用于自行业务处理(采用回调时会带入)
      */
     BasicDict extendParam;
+
+    /**
+     * 回调url。云片短信时存在
+     */
+    String callBackUrl;
 }
