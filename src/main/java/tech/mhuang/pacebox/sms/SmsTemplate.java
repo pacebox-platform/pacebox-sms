@@ -25,7 +25,7 @@ public class SmsTemplate implements SmsOperation {
     /**
      * 具体配置了多少个短信处理器(发送时进行指定）
      */
-    private Map<String, BaseSmsHandler> smsHandlerMap = new ConcurrentHashMap<>();
+    private final Map<String, BaseSmsHandler> smsHandlerMap = new ConcurrentHashMap<>();
 
     /**
      * 拦截器（用于在消息开始和结束、异常前改变消息、以及可用于短信埋点）
@@ -65,8 +65,7 @@ public class SmsTemplate implements SmsOperation {
      * @return 短信发送结果
      */
     protected SmsSendResult doSend(SmsSendRequest smsSendRequest) {
-        List<SmsSendInterceptor> interceptorList = new ArrayList<>();
-        interceptorList.addAll(interceptors);
+        List<SmsSendInterceptor> interceptorList = new ArrayList<>(interceptors);
         //最后执行短信模板调用
         interceptorList.add(new SmsSendInterceptor.Standard(smsHandlerMap));
         BaseChain<SmsSendRequest, SmsSendResult> chain = new ChainAdapter(interceptorList, 0, smsSendRequest);
