@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>tech.mhuang.pacebox</groupId>
     <artifactId>pacebox-sms</artifactId>
-    <version>1.0.10-jdk17</version>
+    <version>1.0.11-jdk17</version>
     <url>https://gitee.com/pacebox/pacebox-sms.git</url>
     <name>pacebox-sms</name>
     <description>pacebox sms plugin</description>
@@ -13,9 +13,9 @@
         <project.build.sourceEncoding>utf-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>utf-8</project.reporting.outputEncoding>
         <java.version>17</java.version>
-        <lombok.version>1.18.26</lombok.version>
-        <pacebox.core.version>1.1.9-jdk17</pacebox.core.version>
-        <fastjson.version>2.0.31</fastjson.version>
+        <lombok.version>1.18.28</lombok.version>
+        <pacebox.core.version>1.1.10-jdk17</pacebox.core.version>
+        <fastjson.version>2.0.38</fastjson.version>
         <slf4j.api.version>2.0.7</slf4j.api.version>
     </properties>
     <dependencies>
@@ -73,7 +73,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.8.1</version>
+                <version>3.11.0</version>
                 <configuration>
                     <source>${java.version}</source>
                     <target>${java.version}</target>
@@ -82,7 +82,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-javadoc-plugin</artifactId>
-                <version>3.1.1</version>
+                <version>3.5.0</version>
                 <executions>
                     <execution>
                         <phase>package</phase>
@@ -113,7 +113,7 @@
                     <plugin>
                         <groupId>org.apache.maven.plugins</groupId>
                         <artifactId>maven-source-plugin</artifactId>
-                        <version>3.1.0</version>
+                        <version>3.3.0</version>
                         <executions>
                             <execution>
                                 <id>oss</id>
@@ -128,7 +128,7 @@
                     <plugin>
                         <groupId>org.apache.maven.plugins</groupId>
                         <artifactId>maven-gpg-plugin</artifactId>
-                        <version>3.0.1</version>
+                        <version>3.1.0</version>
                         <executions>
                             <execution>
                                 <id>oss</id>
