@@ -12,11 +12,9 @@ import tech.mhuang.pacebox.sms.domain.SmsSendResult;
  * @since 1.0.0
  */
 public class LocalSmsHandler implements BaseSmsHandler {
-    private SmsFieldProperties properties;
 
     @Override
     public void setFieldProperties(SmsFieldProperties properties) {
-        this.properties = properties;
     }
 
     @Override

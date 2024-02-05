@@ -5,29 +5,24 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>tech.mhuang.pacebox</groupId>
     <artifactId>pacebox-sms</artifactId>
-    <version>1.0.11-jdk17</version>
+    <version>1.0.11-jdk21</version>
     <url>https://gitee.com/pacebox/pacebox-sms.git</url>
     <name>pacebox-sms</name>
     <description>pacebox sms plugin</description>
     <properties>
         <project.build.sourceEncoding>utf-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>utf-8</project.reporting.outputEncoding>
-        <java.version>17</java.version>
-        <lombok.version>1.18.28</lombok.version>
-        <pacebox.core.version>1.1.10-jdk17</pacebox.core.version>
-        <fastjson.version>2.0.38</fastjson.version>
-        <slf4j.api.version>2.0.7</slf4j.api.version>
+        <java.version>21</java.version>
+        <lombok.version>1.18.30</lombok.version>
+        <pacebox.core.version>1.1.10-jdk21</pacebox.core.version>
+        <slf4j.api.version>2.0.11</slf4j.api.version>
+        <pacebox.jackson.version>1.0.0-jdk21</pacebox.jackson.version>
     </properties>
     <dependencies>
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
             <version>${lombok.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>com.alibaba.fastjson2</groupId>
-            <artifactId>fastjson2</artifactId>
-            <version>${fastjson.version}</version>
         </dependency>
         <dependency>
             <groupId>tech.mhuang.pacebox</groupId>
@@ -38,6 +33,11 @@
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-api</artifactId>
             <version>${slf4j.api.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>tech.mhuang.pacebox</groupId>
+            <artifactId>pacebox-json-jackson</artifactId>
+            <version>${pacebox.jackson.version}</version>
         </dependency>
     </dependencies>
     <licenses>

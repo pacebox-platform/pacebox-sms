@@ -1,11 +1,12 @@
 package tech.mhuang.pacebox.sms.inteceptor;
 
-import com.alibaba.fastjson2.JSON;
 import lombok.extern.slf4j.Slf4j;
 import tech.mhuang.pacebox.core.chain.BaseChain;
 import tech.mhuang.pacebox.core.chain.BaseInterceptor;
 import tech.mhuang.pacebox.core.exception.BusinessException;
 import tech.mhuang.pacebox.core.util.ObjectUtil;
+import tech.mhuang.pacebox.json.BaseJsonService;
+import tech.mhuang.pacebox.json.jackson.JacksonJsonService;
 import tech.mhuang.pacebox.sms.BaseSmsHandler;
 import tech.mhuang.pacebox.sms.domain.SmsSendRequest;
 import tech.mhuang.pacebox.sms.domain.SmsSendResult;
@@ -34,14 +35,15 @@ public interface SmsSendInterceptor extends BaseInterceptor<BaseChain<SmsSendReq
          */
         private  final Map<String, BaseSmsHandler> smsHandlerMap;
 
+        private final BaseJsonService jsonConverter = new JacksonJsonService();
+
         public Standard(Map<String, BaseSmsHandler> smsHandlerMap) {
             this.smsHandlerMap = smsHandlerMap;
         }
-
         @Override
         public SmsSendResult interceptor(BaseChain<SmsSendRequest, SmsSendResult> chain) {
             SmsSendRequest request = chain.request();
-            log.info("开始发送短信====request:{}", JSON.toJSONString(request));
+            log.info("开始发送短信====request:{}", jsonConverter.toString(request));
             SmsSendResult result;
             BaseSmsHandler smsHandler = smsHandlerMap.get(request.getType());
             if (ObjectUtil.isEmpty(smsHandler)) {
@@ -51,7 +53,7 @@ public interface SmsSendInterceptor extends BaseInterceptor<BaseChain<SmsSendReq
             } else {
                 result = smsHandler.send(request);
             }
-            log.info("短信发送结果====request:{},response:{}", JSON.toJSONString(request), JSON.toJSONString(result));
+            log.info("短信发送结果====request:{},response:{}", jsonConverter.toString(request), jsonConverter.toString(result));
             return result;
         }
     }
