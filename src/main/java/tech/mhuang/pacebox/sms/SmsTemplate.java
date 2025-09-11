@@ -1,6 +1,7 @@
 package tech.mhuang.pacebox.sms;
 
-import lombok.extern.slf4j.Slf4j;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import tech.mhuang.pacebox.core.chain.BaseChain;
 import tech.mhuang.pacebox.core.chain.ChainAdapter;
 import tech.mhuang.pacebox.sms.domain.SmsSendRequest;
@@ -19,9 +20,9 @@ import java.util.concurrent.CopyOnWriteArrayList;
  * @author mhuang
  * @since 1.0.0
  */
-@Slf4j
 public class SmsTemplate implements SmsOperation {
 
+    private static final Logger log = LoggerFactory.getLogger(SmsTemplate.class);
     /**
      * 具体配置了多少个短信处理器(发送时进行指定）
      */

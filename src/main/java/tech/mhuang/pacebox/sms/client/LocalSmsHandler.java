@@ -19,6 +19,6 @@ public class LocalSmsHandler implements BaseSmsHandler {
 
     @Override
     public SmsSendResult send(SmsSendRequest smsSendRequest) {
-        return SmsSendResult.builder().success(true).extendParam(smsSendRequest.getExtendParam()).build();
+        return SmsSendResult.builder().withSuccess(true).withExtendParam(smsSendRequest.getExtendParam()).build();
     }
 }

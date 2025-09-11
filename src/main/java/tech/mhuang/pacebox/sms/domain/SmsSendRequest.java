@@ -1,10 +1,5 @@
 package tech.mhuang.pacebox.sms.domain;
 
-import lombok.AllArgsConstructor;
-import lombok.Builder;
-import lombok.Data;
-import lombok.EqualsAndHashCode;
-import lombok.NoArgsConstructor;
 import tech.mhuang.pacebox.core.dict.BasicDict;
 
 /**
@@ -13,11 +8,6 @@ import tech.mhuang.pacebox.core.dict.BasicDict;
  * @author mhuang
  * @since 1.0.0
  */
-@Data
-@Builder
-@AllArgsConstructor
-@NoArgsConstructor
-@EqualsAndHashCode(callSuper = false)
 public class SmsSendRequest {
 
     /**
@@ -63,4 +53,138 @@ public class SmsSendRequest {
      * 回调url。云片短信时存在
      */
     String callBackUrl;
+
+    public String getType() {
+        return type;
+    }
+
+    public void setType(String type) {
+        this.type = type;
+    }
+
+    public String getAppId() {
+        return appId;
+    }
+
+    public void setAppId(String appId) {
+        this.appId = appId;
+    }
+
+    public String getMobile() {
+        return mobile;
+    }
+
+    public void setMobile(String mobile) {
+        this.mobile = mobile;
+    }
+
+    public String getContent() {
+        return content;
+    }
+
+    public void setContent(String content) {
+        this.content = content;
+    }
+
+    public String getSign() {
+        return sign;
+    }
+
+    public void setSign(String sign) {
+        this.sign = sign;
+    }
+
+    public String getTemplateCode() {
+        return templateCode;
+    }
+
+    public void setTemplateCode(String templateCode) {
+        this.templateCode = templateCode;
+    }
+
+    public BasicDict getTemplateParam() {
+        return templateParam;
+    }
+
+    public void setTemplateParam(BasicDict templateParam) {
+        this.templateParam = templateParam;
+    }
+
+    public BasicDict getExtendParam() {
+        return extendParam;
+    }
+
+    public void setExtendParam(BasicDict extendParam) {
+        this.extendParam = extendParam;
+    }
+
+    public String getCallBackUrl() {
+        return callBackUrl;
+    }
+
+    public void setCallBackUrl(String callBackUrl) {
+        this.callBackUrl = callBackUrl;
+    }
+
+    public static SmsSendRequestBuilder builder() {
+        return new SmsSendRequestBuilder();
+    }
+
+
+    public static final class SmsSendRequestBuilder {
+        private SmsSendRequest smsSendRequest;
+
+        private SmsSendRequestBuilder() {
+            smsSendRequest = new SmsSendRequest();
+        }
+
+        public SmsSendRequestBuilder withType(String type) {
+            smsSendRequest.setType(type);
+            return this;
+        }
+
+        public SmsSendRequestBuilder withAppId(String appId) {
+            smsSendRequest.setAppId(appId);
+            return this;
+        }
+
+        public SmsSendRequestBuilder withMobile(String mobile) {
+            smsSendRequest.setMobile(mobile);
+            return this;
+        }
+
+        public SmsSendRequestBuilder withContent(String content) {
+            smsSendRequest.setContent(content);
+            return this;
+        }
+
+        public SmsSendRequestBuilder withSign(String sign) {
+            smsSendRequest.setSign(sign);
+            return this;
+        }
+
+        public SmsSendRequestBuilder withTemplateCode(String templateCode) {
+            smsSendRequest.setTemplateCode(templateCode);
+            return this;
+        }
+
+        public SmsSendRequestBuilder withTemplateParam(BasicDict templateParam) {
+            smsSendRequest.setTemplateParam(templateParam);
+            return this;
+        }
+
+        public SmsSendRequestBuilder withExtendParam(BasicDict extendParam) {
+            smsSendRequest.setExtendParam(extendParam);
+            return this;
+        }
+
+        public SmsSendRequestBuilder withCallBackUrl(String callBackUrl) {
+            smsSendRequest.setCallBackUrl(callBackUrl);
+            return this;
+        }
+
+        public SmsSendRequest build() {
+            return smsSendRequest;
+        }
+    }
 }

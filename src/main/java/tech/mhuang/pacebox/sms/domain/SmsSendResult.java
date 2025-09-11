@@ -1,10 +1,5 @@
 package tech.mhuang.pacebox.sms.domain;
 
-import lombok.AllArgsConstructor;
-import lombok.Builder;
-import lombok.Data;
-import lombok.EqualsAndHashCode;
-import lombok.NoArgsConstructor;
 import tech.mhuang.pacebox.core.dict.BasicDict;
 
 /**
@@ -13,11 +8,6 @@ import tech.mhuang.pacebox.core.dict.BasicDict;
  * @author mhuang
  * @since 1.0.0
  */
-@Data
-@Builder
-@AllArgsConstructor
-@NoArgsConstructor
-@EqualsAndHashCode(callSuper = false)
 public class SmsSendResult {
 
     /**
@@ -49,4 +39,98 @@ public class SmsSendResult {
      * 异常
      */
     private Throwable throwable;
+
+    public String getBizId() {
+        return bizId;
+    }
+
+    public void setBizId(String bizId) {
+        this.bizId = bizId;
+    }
+
+    public String getRequestId() {
+        return requestId;
+    }
+
+    public void setRequestId(String requestId) {
+        this.requestId = requestId;
+    }
+
+    public boolean isSuccess() {
+        return success;
+    }
+
+    public void setSuccess(boolean success) {
+        this.success = success;
+    }
+
+    public String getMessage() {
+        return message;
+    }
+
+    public void setMessage(String message) {
+        this.message = message;
+    }
+
+    public BasicDict getExtendParam() {
+        return extendParam;
+    }
+
+    public void setExtendParam(BasicDict extendParam) {
+        this.extendParam = extendParam;
+    }
+
+    public Throwable getThrowable() {
+        return throwable;
+    }
+
+    public void setThrowable(Throwable throwable) {
+        this.throwable = throwable;
+    }
+
+    public static SmsSendResultBuilder builder() {
+        return new SmsSendResultBuilder();
+    }
+
+    public static final class SmsSendResultBuilder {
+        private SmsSendResult smsSendResult;
+
+        private SmsSendResultBuilder() {
+            smsSendResult = new SmsSendResult();
+        }
+
+        public SmsSendResultBuilder withBizId(String bizId) {
+            smsSendResult.setBizId(bizId);
+            return this;
+        }
+
+        public SmsSendResultBuilder withRequestId(String requestId) {
+            smsSendResult.setRequestId(requestId);
+            return this;
+        }
+
+        public SmsSendResultBuilder withSuccess(boolean success) {
+            smsSendResult.setSuccess(success);
+            return this;
+        }
+
+        public SmsSendResultBuilder withMessage(String message) {
+            smsSendResult.setMessage(message);
+            return this;
+        }
+
+        public SmsSendResultBuilder withExtendParam(BasicDict extendParam) {
+            smsSendResult.setExtendParam(extendParam);
+            return this;
+        }
+
+        public SmsSendResultBuilder withThrowable(Throwable throwable) {
+            smsSendResult.setThrowable(throwable);
+            return this;
+        }
+
+        public SmsSendResult build() {
+            return smsSendResult;
+        }
+    }
 }

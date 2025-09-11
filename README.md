@@ -10,8 +10,11 @@ pacebox-sms 基于pacebox & 第三方短信 融合的工具包
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## 简介
+
 pacebox-sms 是一个基于pacebox & 第三方短信（BAT）融合的工具包、屏蔽第三方调用相关接口进行统一化封装
+
 ## 结构
+
 ```
     - domain     封装的请求、响应包
     - extract    第三方扩展工具包
@@ -28,7 +31,9 @@ pacebox-sms 是一个基于pacebox & 第三方短信（BAT）融合的工具包�
 ## 安装
 
 ### MAVEN
+
 在pom.xml中加入
+
 ```
     <dependency>
         <groupId>tech.mhuang.pacebox</groupId>
@@ -36,14 +41,18 @@ pacebox-sms 是一个基于pacebox & 第三方短信（BAT）融合的工具包�
         <version>${laster.version}</version>
     </dependency>
 ```
+
 ### 非MAVEN
+
 下载任意链接
+
 - [Maven中央库1](https://repo1.maven.org/maven2/tech/mhuang/pacebox/pacebox-sms/)
 - [Maven中央库2](http://repo2.maven.org/maven2/tech/mhuang/pacebox/pacebox-sms/)
 
 ## demo案例
 
 ### SpringBoot
+
 [点击访问源码](http://gitee.com/pacebox/inter-boot-demo)
 
 > 注意
