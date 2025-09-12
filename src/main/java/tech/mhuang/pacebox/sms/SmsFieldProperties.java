@@ -1,6 +1,5 @@
 package tech.mhuang.pacebox.sms;
 
-import lombok.experimental.Tolerate;
 
 /**
  * 短信字段属性
@@ -11,7 +10,6 @@ import lombok.experimental.Tolerate;
 
 public class SmsFieldProperties {
 
-    @Tolerate
     public SmsFieldProperties() {
 
     }

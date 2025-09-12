@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>tech.mhuang.pacebox</groupId>
     <artifactId>pacebox-sms</artifactId>
-    <version>1.0.13-jdk24</version>
+    <version>1.0.14-jdk24</version>
     <url>https://gitee.com/pacebox/pacebox-sms.git</url>
     <name>pacebox-sms</name>
     <description>pacebox sms plugin</description>
@@ -15,7 +15,7 @@
         <java.version>24</java.version>
         <pacebox.core.version>1.1.11-jdk24</pacebox.core.version>
         <slf4j.api.version>2.0.17</slf4j.api.version>
-        <pacebox.jackson.version>1.0.2-jdk24</pacebox.jackson.version>
+        <pacebox.jackson.version>1.0.3-jdk24</pacebox.jackson.version>
     </properties>
     <dependencies>
         <dependency>
