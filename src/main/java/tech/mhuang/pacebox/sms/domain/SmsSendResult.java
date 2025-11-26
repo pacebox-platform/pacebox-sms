@@ -93,7 +93,7 @@ public class SmsSendResult {
     }
 
     public static final class SmsSendResultBuilder {
-        private SmsSendResult smsSendResult;
+        private final SmsSendResult smsSendResult;
 
         private SmsSendResultBuilder() {
             smsSendResult = new SmsSendResult();

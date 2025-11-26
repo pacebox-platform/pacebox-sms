@@ -132,7 +132,7 @@ public class SmsSendRequest {
 
 
     public static final class SmsSendRequestBuilder {
-        private SmsSendRequest smsSendRequest;
+        private final SmsSendRequest smsSendRequest;
 
         private SmsSendRequestBuilder() {
             smsSendRequest = new SmsSendRequest();

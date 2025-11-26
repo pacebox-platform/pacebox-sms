@@ -111,7 +111,7 @@ public class SmsFieldProperties {
 
 
     public static final class SmsFieldPropertiesBuilder {
-        private SmsFieldProperties smsFieldProperties;
+        private final SmsFieldProperties smsFieldProperties;
 
         private SmsFieldPropertiesBuilder() {
             smsFieldProperties = new SmsFieldProperties();
